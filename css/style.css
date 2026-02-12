@@ -1,0 +1,257 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: a;
+}
+body{
+   background-color: #f4f6f8;
+   color: #333;
+    text-align: center;
+}
+.header{
+    background-color: #1f2933;
+    color: white;
+    padding: 30px 10px;
+}
+.navbar{
+    background-color: #0ea5e9;
+    padding: 12px;
+}
+.navbar a{
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+.navbar a:hover{
+    text-decoration: underline;
+}
+.container{
+ max-width: 800px;
+ margin: 40px auto;
+ padding: 20px;
+ background-color: white;
+ margin-bottom: 10px;
+}
+.profile-pic{
+    width: 150px;
+    border-radius: 50%;
+    margin: 20px ;
+}
+.container h2{
+    margin-bottom: 10px;
+}
+.container p{
+    font-size: 16px;
+    line-height: 1.6;
+}
+buttons{
+    margin-top: 20px;
+}
+buttons a{
+    display: inline;
+    background-color: #1f2933;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px;
+    border-radius: 5px;
+    text-decoration: none;
+}
+buttons a:hover{
+    background-color: #0ea5e9;
+}
+.footer{
+    background-color: #1f2933;
+    color: white;
+    padding: 15px;
+    margin-top: 30px;
+}
+/*Education Section*/
+.education-container{
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 20px;
+}
+/*Education-Cards*/
+.edu-card{
+    background-color: #ffffff;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-left: 6px solid #0ea5e9;
+    border-radius: 8px;
+    text-align: left;
+    box-shadow: 0 4px 8px rgba(0 0 0 0 1);
+}
+.edu-card h2{
+    color: #1f2933;
+    margin-bottom: 10px;
+}
+.edu-card p{
+    font-size: 16px;
+    margin: 5px 0;
+}
+
+/*Experience Page*/
+.experience{
+    padding: 30px;
+    max-width: 900px;
+    margin: auto;
+}
+.experience h1{
+    text-align: center;
+    margin-bottom: 30px;
+}
+.exp-card{
+    background-color: #f1f5f9;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0 0 0 0 1);
+}
+.exp-card h2{
+    color: #0ea5e9;
+    margin-bottom: 5px;
+}
+.company{
+    font-weight: bold;
+}
+.duration{
+    font-size: 14px;
+    color: gray;
+    margin-bottom: 10px;
+}
+.edu-card ul{
+    padding-left: 20px;
+}
+.edu-card li{
+    margin-bottom: 6px;
+}
+
+/*Projects Section*/
+.projects{
+    padding: 40px 20px;
+    max-width: 1000px;
+    margin: auto;
+    text-align: center;
+}
+.projects h1{
+    margin-bottom: 30px;
+}
+/*Projects Grid*/
+.project-card{
+    background-color: #ffffff;
+    width: 260px;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0 0 0 0 1);
+    transition: transform 0.3s,box-shadow 0.3s;
+}
+.project-card h2{
+    color: #0ea5e9;
+    margin-bottom: 10px;
+}
+.project-card p{
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+.project-card span{
+    font-size: 13px;
+    color: gray;
+}
+/*Hover Effect*/
+.project-card:hover{
+    transform: translate(-5px);
+    box-shadow: 0 10px 20px rgba(0 0 0 0 15);
+}
+
+/*Contact Section*/
+.contact{
+    padding: 40px 20px;
+    max-width: 600px;
+    margin: auto;
+    text-align: center;
+}
+.contact h1{
+    margin-bottom: 20px;
+}
+
+/*Contact Form*/
+.contact-form{
+    background-color: #f8fafc;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0 0 0 0 1);
+    text-align: left;
+}
+.contact-form label{
+    display: block;
+    margin: 12px 0 5px;
+    font-weight: 600;
+}
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    outline: none;
+}
+.contact-form input:focus,
+.contact-form textarea:focus{
+    border-color: #0ea5e9;
+}
+.contact-form button{
+    margin-top: 15px;
+    width: 100%;
+    padding: 12px;
+    background-color: #0ea5e9;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+.contact-form button:hover{
+    background-color: #0284c7;
+}
+
+
+
+
+/*Mobile Responsive Design*/
+
+@media(max-width:768px){
+
+    /*Navbar*/
+    .navbar{
+        padding: 10px;
+    }
+}
+.navbar a{
+    display: block;
+    margin: 10px 0;
+}
+
+/*Projects*/
+.projects-grid{
+    flex-direction: column;
+    align-items: center;
+}
+
+.project-card{
+    width: 90%;
+}
+
+/*Experience Education*/
+.experience,
+.education-container{
+    padding: 20px;
+
+}
+
+/*Contact*/
+.contact{
+    padding: 20px;
+}
